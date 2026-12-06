@@ -52,7 +52,9 @@ meta={'release':'Gaia DR4','retrieved':'2026-12-06','defaultModel':'lin','epoch'
 out=json.dumps({'meta':meta,'stars':entries,'comparison':comparison},separators=(',',':'),allow_nan=False)+'\n'
 def equivalent(a,b,path='root'):
  if isinstance(a,float) and isinstance(b,(float,int)):
-  assert math.isclose(a,b,rel_tol=1e-12,abs_tol=1e-12), (path,a,b)
+  # Closest-approach times can cancel near zero; allow 0.32 s across libm/Python versions.
+  tolerance=1e-8 if path.endswith('/yearsFromEpoch') else 1e-12
+  assert math.isclose(a,b,rel_tol=1e-12,abs_tol=tolerance), (path,a,b)
  elif isinstance(a,dict):
   assert isinstance(b,dict) and a.keys()==b.keys(), path
   for k in a:equivalent(a[k],b[k],path+'/'+k)
