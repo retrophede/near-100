@@ -9,3 +9,5 @@ Drag to orbit, scroll to zoom, or select a star to inspect its data and explore 
 The star catalogue follows the 2023 Reylé census. Planet data comes from the NASA Exoplanet Archive; disputed entries are kept separate. Colours are estimates from spectral type. Planetary paths, surfaces and apparent sizes are illustrative.
 
 Three.js powers all geometry and shaders. No 3D models or surface textures are downloaded.
+
+Gaia DR4 measurements are available for 88 exact crossmatches in the original sample. [Data and methods](https://retrophede.github.io/near-100/dr4.html) explain model choices, missing matches and candidate planets. The original 2023 sample and ranks remain reproducible.

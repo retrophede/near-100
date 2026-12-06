@@ -3,14 +3,14 @@
     "retrieved": "2026-12-06",
     "planetSource": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cgaia_dr3_id%2Csy_dist%2Cra%2Cdec%2Cpl_orbper%2Cpl_orbsmax%2Cpl_orbeccen%2Cpl_rade%2Cpl_bmasse%2Cst_teff%2Cpl_controv_flag%2Ccb_flag%2Cpl_orbpererr1%2Cpl_orbpererr2%2Cpl_orbsmaxerr1%2Cpl_orbsmaxerr2%2Cpl_orbper_reflink%2Cpl_orbsmax_reflink%2Cst_teff_reflink+from+pscomppars+where+sy_dist+%3C+6.1&format=json",
     "spectralSource": "https://www.pas.rochester.edu/~emamajek/EEM_dwarf_UBVIJHK_colors_Teff.txt",
-    "colourMethod": "Planck spectrum \u2192 approximate CIE XYZ \u2192 sRGB, normalised per star; temperature inferred from spectral type, not a measured spectrum. Unknowns neutral grey.",
+    "colourMethod": "Planck spectrum \u2192 approximate CIE XYZ \u2192 sRGB, normalised per star; temperature from DR4 literature compilation where available, otherwise inferred from spectral type; not a measured spectrum. Unknowns neutral grey.",
     "unmatchedOutsideCatalogue": [
       "HD 20794 e",
       "HD 20794 d",
       "HD 20794 f",
       "HD 20794 b"
     ],
-    "policy": "Only archive confirmed, non-controversial planets are visualised. Disputed entries retained separately. Missing host data does not imply absence of planets. No DR4 astrometric update."
+    "policy": "Only archive confirmed, non-controversial planets are visualised. Disputed entries retained separately. Missing host data does not imply absence of planets. DR4 astrometry is applied as a separate overlay; baseline selection is unchanged."
   },
   "stars": {
     "sun": {
@@ -86,9 +86,9 @@
       "disputedPlanets": []
     },
     "1": {
-      "temperatureK": 2930,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffb769",
+      "temperatureK": 2921.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffb668",
       "planets": [
         {
           "name": "Proxima Cen d",
@@ -146,9 +146,9 @@
       "disputedPlanets": []
     },
     "5": {
-      "temperatureK": 3270,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc27e",
+      "temperatureK": 3339.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc482",
       "planets": [
         {
           "name": "Barnard d",
@@ -230,16 +230,16 @@
       "disputedPlanets": []
     },
     "9": {
-      "temperatureK": 2810,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffb261",
+      "temperatureK": 2824.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffb362",
       "planets": [],
       "disputedPlanets": []
     },
     "10": {
-      "temperatureK": 3620,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffcb92",
+      "temperatureK": 3716.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffce97",
       "planets": [
         {
           "name": "GJ 411 b",
@@ -290,44 +290,44 @@
       "disputedPlanets": []
     },
     "14": {
-      "temperatureK": null,
-      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
-      "colour": "#b8b8b8",
+      "temperatureK": 25369.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2017ApJ...840...70B",
+      "colour": "#a5bdff",
       "planets": [],
       "disputedPlanets": []
     },
     "16": {
-      "temperatureK": 2810,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffb261",
+      "temperatureK": 2887.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffb566",
       "planets": [],
       "disputedPlanets": []
     },
     "15": {
-      "temperatureK": 3060,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffbb71",
+      "temperatureK": 2924.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffb669",
       "planets": [],
       "disputedPlanets": []
     },
     "17": {
-      "temperatureK": 3270,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc27e",
+      "temperatureK": 3344.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc483",
       "planets": [],
       "disputedPlanets": []
     },
     "18": {
-      "temperatureK": 3060,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffbb71",
+      "temperatureK": 3023.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffba6f",
       "planets": [],
       "disputedPlanets": []
     },
     "19": {
-      "temperatureK": 5100,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffe8d4",
+      "temperatureK": 5437.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffeddf",
       "planets": [
         {
           "name": "eps Eri b",
@@ -352,9 +352,9 @@
       "disputedPlanets": []
     },
     "21": {
-      "temperatureK": 3560,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffca8f",
+      "temperatureK": 3839.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffd19e",
       "planets": [
         {
           "name": "GJ 887 e",
@@ -436,9 +436,9 @@
       "disputedPlanets": []
     },
     "24": {
-      "temperatureK": 3210,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc07b",
+      "temperatureK": 3239.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc17d",
       "planets": [
         {
           "name": "Ross 128 b",
@@ -463,9 +463,9 @@
       "disputedPlanets": []
     },
     "26": {
-      "temperatureK": 3060,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffbb71",
+      "temperatureK": 2948.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffb76a",
       "planets": [],
       "disputedPlanets": []
     },
@@ -484,16 +484,16 @@
       "disputedPlanets": []
     },
     "30": {
-      "temperatureK": 4100,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffd6aa",
+      "temperatureK": 4270.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffdab2",
       "planets": [],
       "disputedPlanets": []
     },
     "29": {
-      "temperatureK": 4440,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffddba",
+      "temperatureK": 4689.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffe2c4",
       "planets": [],
       "disputedPlanets": []
     },
@@ -512,9 +512,9 @@
       "disputedPlanets": []
     },
     "33": {
-      "temperatureK": 3430,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc688",
+      "temperatureK": 3515.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc88c",
       "planets": [
         {
           "name": "Gl 725 A b",
@@ -539,16 +539,16 @@
       "disputedPlanets": []
     },
     "34": {
-      "temperatureK": 3270,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "temperatureK": 3269.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
       "colour": "#ffc27e",
       "planets": [],
       "disputedPlanets": []
     },
     "35": {
-      "temperatureK": 3660,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffcc94",
+      "temperatureK": 3755.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffcf99",
       "planets": [
         {
           "name": "GJ 15 A c",
@@ -593,23 +593,23 @@
       ]
     },
     "38": {
-      "temperatureK": 3270,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc27e",
+      "temperatureK": 3332.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc382",
       "planets": [],
       "disputedPlanets": []
     },
     "39": {
-      "temperatureK": 2740,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "temperatureK": 2737.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
       "colour": "#ffb05c",
       "planets": [],
       "disputedPlanets": []
     },
     "40": {
-      "temperatureK": 4440,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffddba",
+      "temperatureK": 5048.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffe8d2",
       "planets": [
         {
           "name": "eps Ind A b",
@@ -634,9 +634,9 @@
       "disputedPlanets": []
     },
     "44": {
-      "temperatureK": 5430,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffeddf",
+      "temperatureK": 5673.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#fff0e7",
       "planets": [],
       "disputedPlanets": [
         {
@@ -699,9 +699,9 @@
       ]
     },
     "45": {
-      "temperatureK": 2930,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffb769",
+      "temperatureK": 2973.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffb86c",
       "planets": [
         {
           "name": "GJ 1061 b",
@@ -764,9 +764,9 @@
       "disputedPlanets": []
     },
     "49": {
-      "temperatureK": 3210,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc07b",
+      "temperatureK": 3167.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffbe78",
       "planets": [
         {
           "name": "YZ Cet b",
@@ -829,9 +829,9 @@
       "disputedPlanets": []
     },
     "53": {
-      "temperatureK": 3270,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc27e",
+      "temperatureK": 3379.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc585",
       "planets": [
         {
           "name": "GJ 273 c",
@@ -875,9 +875,9 @@
       "disputedPlanets": []
     },
     "56": {
-      "temperatureK": 2810,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffb261",
+      "temperatureK": 2763.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffb15d",
       "planets": [
         {
           "name": "Teegarden's Star b",
@@ -940,9 +940,9 @@
       "disputedPlanets": []
     },
     "59": {
-      "temperatureK": null,
-      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
-      "colour": "#b8b8b8",
+      "temperatureK": 3888.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffd2a0",
       "planets": [],
       "disputedPlanets": [
         {
@@ -967,44 +967,44 @@
       ]
     },
     "60": {
-      "temperatureK": 3660,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffcc94",
+      "temperatureK": 4082.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffd6a9",
       "planets": [],
       "disputedPlanets": []
     },
     "62": {
-      "temperatureK": 3210,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc07b",
+      "temperatureK": 3137.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffbd76",
       "planets": [],
       "disputedPlanets": []
     },
     "63": {
-      "temperatureK": 2570,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffa94f",
+      "temperatureK": 2407.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffa242",
       "planets": [],
       "disputedPlanets": []
     },
     "61": {
-      "temperatureK": 3430,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc688",
+      "temperatureK": 3288.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffc27f",
       "planets": [],
       "disputedPlanets": []
     },
     "65": {
-      "temperatureK": 2380,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffa140",
+      "temperatureK": 2410.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffa242",
       "planets": [],
       "disputedPlanets": []
     },
     "66": {
-      "temperatureK": 3110,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffbd75",
+      "temperatureK": 3207.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc07b",
       "planets": [],
       "disputedPlanets": []
     },
@@ -1016,9 +1016,9 @@
       "disputedPlanets": []
     },
     "69": {
-      "temperatureK": 3430,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc688",
+      "temperatureK": 3393.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc586",
       "planets": [
         {
           "name": "Wolf 1061 b",
@@ -1081,30 +1081,30 @@
       "disputedPlanets": []
     },
     "73": {
-      "temperatureK": null,
-      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
-      "colour": "#b8b8b8",
+      "temperatureK": 6168.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2024A&A...682A...5V",
+      "colour": "#fff6f5",
       "planets": [],
       "disputedPlanets": []
     },
     "74": {
-      "temperatureK": 2930,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffb769",
+      "temperatureK": 2962.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffb86b",
       "planets": [],
       "disputedPlanets": []
     },
     "76": {
-      "temperatureK": 3560,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffca8f",
+      "temperatureK": 3741.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffce99",
       "planets": [],
       "disputedPlanets": []
     },
     "77": {
-      "temperatureK": 3110,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffbd75",
+      "temperatureK": 3173.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffbf79",
       "planets": [
         {
           "name": "GJ 9066 c",
@@ -1129,16 +1129,16 @@
       "disputedPlanets": []
     },
     "75": {
-      "temperatureK": 2680,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffad57",
+      "temperatureK": 2980.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffb86c",
       "planets": [],
       "disputedPlanets": []
     },
     "80": {
-      "temperatureK": 3430,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc688",
+      "temperatureK": 3510.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc88c",
       "planets": [
         {
           "name": "GJ 687 b",
@@ -1182,9 +1182,9 @@
       "disputedPlanets": []
     },
     "82": {
-      "temperatureK": 3560,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffca8f",
+      "temperatureK": 3547.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc98e",
       "planets": [
         {
           "name": "GJ 674 b",
@@ -1209,30 +1209,30 @@
       "disputedPlanets": []
     },
     "85": {
-      "temperatureK": 2740,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffb05c",
+      "temperatureK": 2711.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffaf5a",
       "planets": [],
       "disputedPlanets": []
     },
     "86": {
-      "temperatureK": null,
-      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
-      "colour": "#b8b8b8",
+      "temperatureK": 7599.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2024A&A...682A...5V",
+      "colour": "#e9ebff",
       "planets": [],
       "disputedPlanets": []
     },
     "89": {
-      "temperatureK": 2930,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffb769",
+      "temperatureK": 2915.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffb668",
       "planets": [],
       "disputedPlanets": []
     },
     "91": {
-      "temperatureK": 3210,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc07b",
+      "temperatureK": 3354.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc483",
       "planets": [
         {
           "name": "GJ 876 d",
@@ -1314,9 +1314,9 @@
       "disputedPlanets": []
     },
     "87": {
-      "temperatureK": 2930,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffb769",
+      "temperatureK": 2957.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffb86b",
       "planets": [],
       "disputedPlanets": []
     },
@@ -1328,16 +1328,16 @@
       "disputedPlanets": []
     },
     "96": {
-      "temperatureK": 2930,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffb769",
+      "temperatureK": 2966.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffb86b",
       "planets": [],
       "disputedPlanets": []
     },
     "97": {
-      "temperatureK": 2930,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffb769",
+      "temperatureK": 2967.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffb86b",
       "planets": [
         {
           "name": "GJ 1002 b",
@@ -1381,37 +1381,37 @@
       "disputedPlanets": []
     },
     "99": {
-      "temperatureK": 4045,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffd5a8",
+      "temperatureK": 4251.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffdab1",
       "planets": [],
       "disputedPlanets": []
     },
     "100": {
-      "temperatureK": 3660,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffcc94",
+      "temperatureK": 3815.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffd09c",
       "planets": [],
       "disputedPlanets": []
     },
     "101": {
-      "temperatureK": 2930,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffb769",
+      "temperatureK": 2866.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffb465",
       "planets": [],
       "disputedPlanets": []
     },
     "102": {
-      "temperatureK": 3430,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc688",
+      "temperatureK": 3483.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc88b",
       "planets": [],
       "disputedPlanets": []
     },
     "103": {
-      "temperatureK": 3620,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffcb92",
+      "temperatureK": 3702.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffcd97",
       "planets": [
         {
           "name": "GJ 832 b",
@@ -1436,9 +1436,9 @@
       "disputedPlanets": []
     },
     "106": {
-      "temperatureK": 3060,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffbb71",
+      "temperatureK": 3295.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc280",
       "planets": [
         {
           "name": "GJ 682 b",
@@ -1482,51 +1482,51 @@
       "disputedPlanets": []
     },
     "110": {
-      "temperatureK": null,
-      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
-      "colour": "#b8b8b8",
+      "temperatureK": 17200.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2017ApJ...848...16B",
+      "colour": "#b0c5ff",
       "planets": [],
       "disputedPlanets": []
     },
     "109": {
-      "temperatureK": 5220,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffead8",
+      "temperatureK": 5786.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#fff1ea",
       "planets": [],
       "disputedPlanets": []
     },
     "111": {
-      "temperatureK": 3110,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffbd75",
+      "temperatureK": 3257.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc17e",
       "planets": [],
       "disputedPlanets": []
     },
     "112": {
-      "temperatureK": 3210,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc07b",
+      "temperatureK": 3393.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc586",
       "planets": [],
       "disputedPlanets": []
     },
     "114": {
-      "temperatureK": 2680,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffad57",
+      "temperatureK": 2851.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffb464",
       "planets": [],
       "disputedPlanets": []
     },
     "116": {
-      "temperatureK": 4600,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffe0c0",
+      "temperatureK": 4353.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffdcb6",
       "planets": [],
       "disputedPlanets": []
     },
     "115": {
-      "temperatureK": 5270,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffebda",
+      "temperatureK": 5851.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#fff2ec",
       "planets": [],
       "disputedPlanets": []
     },
@@ -1538,37 +1538,37 @@
       "disputedPlanets": []
     },
     "113": {
-      "temperatureK": 2680,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffad57",
+      "temperatureK": 2918.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffb668",
       "planets": [],
       "disputedPlanets": []
     },
     "119": {
-      "temperatureK": 3270,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc27e",
+      "temperatureK": 3310.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc381",
       "planets": [],
       "disputedPlanets": []
     },
     "121": {
-      "temperatureK": 3210,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc07b",
+      "temperatureK": 3407.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc686",
       "planets": [],
       "disputedPlanets": []
     },
     "122": {
-      "temperatureK": 2740,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffb05c",
+      "temperatureK": 2828.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffb362",
       "planets": [],
       "disputedPlanets": []
     },
     "124": {
-      "temperatureK": 3210,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc07b",
+      "temperatureK": 3249.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc17d",
       "planets": [
         {
           "name": "GJ 3323 b",
@@ -1612,30 +1612,30 @@
       "disputedPlanets": []
     },
     "127": {
-      "temperatureK": 3620,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffcb92",
+      "temperatureK": 3805.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffd09c",
       "planets": [],
       "disputedPlanets": []
     },
     "129": {
-      "temperatureK": null,
-      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
-      "colour": "#b8b8b8",
+      "temperatureK": 6722.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2024A&A...682A...5V",
+      "colour": "#faf6ff",
       "planets": [],
       "disputedPlanets": []
     },
     "128": {
-      "temperatureK": 3210,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc07b",
+      "temperatureK": 3307.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc381",
       "planets": [],
       "disputedPlanets": []
     },
     "131": {
-      "temperatureK": 3430,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc688",
+      "temperatureK": 3483.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc88b",
       "planets": [
         {
           "name": "GJ 251 b",
@@ -1679,30 +1679,30 @@
       "disputedPlanets": []
     },
     "133": {
-      "temperatureK": 3210,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc07b",
+      "temperatureK": 3305.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc380",
       "planets": [],
       "disputedPlanets": []
     },
     "135": {
-      "temperatureK": 2420,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffa243",
+      "temperatureK": 2396.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffa141",
       "planets": [],
       "disputedPlanets": []
     },
     "136": {
-      "temperatureK": 3620,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffcb92",
+      "temperatureK": 3793.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffd09b",
       "planets": [],
       "disputedPlanets": []
     },
     "138": {
-      "temperatureK": 3660,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffcc94",
+      "temperatureK": 3842.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffd19e",
       "planets": [],
       "disputedPlanets": [
         {
@@ -1746,51 +1746,51 @@
       ]
     },
     "142": {
-      "temperatureK": 5380,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffecdd",
+      "temperatureK": 5934.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#fff3ef",
       "planets": [],
       "disputedPlanets": []
     },
     "143": {
-      "temperatureK": 3210,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc07b",
+      "temperatureK": 3324.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc382",
       "planets": [],
       "disputedPlanets": []
     },
     "144": {
-      "temperatureK": 4600,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffe0c0",
+      "temperatureK": 4980.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffe6cf",
       "planets": [],
       "disputedPlanets": []
     },
     "148": {
-      "temperatureK": 3210,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc07b",
+      "temperatureK": 3469.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc78a",
       "planets": [],
       "disputedPlanets": []
     },
     "149": {
-      "temperatureK": 3110,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffbd75",
+      "temperatureK": 3238.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffc17c",
       "planets": [],
       "disputedPlanets": []
     },
     "150": {
-      "temperatureK": 3660,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffcc94",
+      "temperatureK": 3812.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffd09c",
       "planets": [],
       "disputedPlanets": []
     },
     "151": {
-      "temperatureK": 3430,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc688",
+      "temperatureK": 3598.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffcb91",
       "planets": [
         {
           "name": "HD 180617 b",
@@ -1815,30 +1815,30 @@
       "disputedPlanets": []
     },
     "154": {
-      "temperatureK": 3470,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffc78a",
+      "temperatureK": 3562.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffca8f",
       "planets": [],
       "disputedPlanets": []
     },
     "153": {
-      "temperatureK": 2570,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffa94f",
+      "temperatureK": 3059.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffbb71",
       "planets": [],
       "disputedPlanets": []
     },
     "155": {
-      "temperatureK": 6050,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#fff4f2",
+      "temperatureK": 6131.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#fff5f4",
       "planets": [],
       "disputedPlanets": []
     },
     "145": {
-      "temperatureK": 3660,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffcc94",
+      "temperatureK": 3741.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffce99",
       "planets": [],
       "disputedPlanets": []
     },
@@ -1850,23 +1850,23 @@
       "disputedPlanets": []
     },
     "156": {
-      "temperatureK": 4100,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffd6aa",
+      "temperatureK": 4193.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2015ApJ...804...64M",
+      "colour": "#ffd8af",
       "planets": [],
       "disputedPlanets": []
     },
     "157": {
-      "temperatureK": 5100,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffe8d4",
+      "temperatureK": 5008.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffe7d0",
       "planets": [],
       "disputedPlanets": []
     },
     "158": {
-      "temperatureK": 5170,
-      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
-      "colour": "#ffe9d6",
+      "temperatureK": 5007.0,
+      "temperatureMethod": "Literature temperature compiled in Gaia DR4 \u00b7 2013ApJS..208....9P",
+      "colour": "#ffe7d0",
       "planets": [],
       "disputedPlanets": []
     }

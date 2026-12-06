@@ -1,0 +1,29 @@
+[
+  {
+    "table": "NearestStarsDynamics",
+    "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Performance_verification/NearestStarsDynamics/data/NearestStarsDynamics.parquet",
+    "downloaded": "2026-12-06",
+    "bytes": 657029,
+    "publishedMD5": "a26f73d3d00f039c56039ea161b000d1",
+    "sha256": "e630ab96e8a451e3bf38bf2ce7972b8bb07ef3249563888dc17233618824ff4a",
+    "export": "PyArrow to_pylist; identifier columns as strings; nonfinite values encoded as null; gzip JSON mtime=0"
+  },
+  {
+    "table": "ResolvedPairOrbit",
+    "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Performance_verification/ResolvedPairOrbit/data/ResolvedPairOrbit.parquet",
+    "downloaded": "2026-12-06",
+    "bytes": 161239,
+    "publishedMD5": "8262de85705760e177ecb90177416f24",
+    "sha256": "c8cbbe29ef9554d3a7e72973e98a3872f7dc0d0f1a3242a913edc872487557a9",
+    "export": "PyArrow to_pylist; identifier columns as strings; nonfinite values encoded as null; gzip JSON mtime=0"
+  },
+  {
+    "table": "GaiaExoplanetCandidates",
+    "url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Performance_verification/GaiaExoplanetCandidates/data/GaiaExoplanetCandidates.parquet",
+    "downloaded": "2026-12-06",
+    "bytes": 129483,
+    "publishedMD5": "5f3b072697f807da3508e8888b473534",
+    "sha256": "3b223de4b179a2bf837809beaf127a6273b2027d4f4fa1232cfbca4b657f1101",
+    "export": "PyArrow to_pylist; identifier columns as strings; nonfinite values encoded as null; gzip JSON mtime=0"
+  }
+]

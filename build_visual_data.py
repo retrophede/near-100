@@ -10,7 +10,10 @@ for line in (p/'temperature-source.txt').read_text().splitlines():
  if len(cols)>2 and cols[1].isdigit() and re.fullmatch(r'[OBAFGKM][0-9.]+V',cols[0]):
   match=re.match(r'([OBAFGKM])([0-9.]+)',cols[0]);calibration.append(('OBAFGKM'.index(match[1])*10+float(match[2]),float(cols[1])))
 calibration.sort()
+dr4=json.loads((p/'dr4.json').read_text())['stars'] if (p/'dr4.json').exists() else {}
 def temperature(s):
+ r=dr4.get(s['id'],{}).get('solutions',{}).get('lin',{})
+ if r.get('teff') and 1500<r['teff']<60000:return r['teff'],'Literature temperature compiled in Gaia DR4 · '+str(r.get('teff_ref') or 'reference unavailable')
  if s['id']=='sun':return 5772,'Solar effective temperature (IAU nominal)'
  if s['kind'].startswith('WD') or not s['spectral'] or s['spectral'].startswith('sd'):return None,'No applicable dwarf temperature calibration; neutral marker'
  m=re.search(r'([OBAFGKM])([0-9.]+)',s['spectral'])
@@ -48,6 +51,6 @@ for row in archive['rows']:
 solar=[('Mercury',57.9,88),('Venus',108.2,224.7),('Earth',149.6,365.2),('Mars',228,687),('Jupiter',778.5,4331),('Saturn',1432,10747),('Uranus',2867,30589),('Neptune',4515,59800)]
 visual['sun']['planets']=[{'name':n,'host':'Sun','match':'Solar System','periodDays':d,'semiMajorAU':round(k/149.6,5),'source':'https://nssdc.gsfc.nasa.gov/planetary/factsheet/'} for n,k,d in solar]
 for v in visual.values():v['planets'].sort(key=lambda r:r['semiMajorAU'] if r['semiMajorAU'] is not None else float('inf'))
-result={'meta':{'retrieved':archive['retrieved'],'planetSource':archive['url'],'spectralSource':'https://www.pas.rochester.edu/~emamajek/EEM_dwarf_UBVIJHK_colors_Teff.txt','colourMethod':'Planck spectrum → approximate CIE XYZ → sRGB, normalised per star; temperature inferred from spectral type, not a measured spectrum. Unknowns neutral grey.','unmatchedOutsideCatalogue':unmatched,'policy':'Only archive confirmed, non-controversial planets are visualised. Disputed entries retained separately. Missing host data does not imply absence of planets. No DR4 astrometric update.'},'stars':visual}
+result={'meta':{'retrieved':archive['retrieved'],'planetSource':archive['url'],'spectralSource':'https://www.pas.rochester.edu/~emamajek/EEM_dwarf_UBVIJHK_colors_Teff.txt','colourMethod':'Planck spectrum → approximate CIE XYZ → sRGB, normalised per star; temperature from DR4 literature compilation where available, otherwise inferred from spectral type; not a measured spectrum. Unknowns neutral grey.','unmatchedOutsideCatalogue':unmatched,'policy':'Only archive confirmed, non-controversial planets are visualised. Disputed entries retained separately. Missing host data does not imply absence of planets. DR4 astrometry is applied as a separate overlay; baseline selection is unchanged.'},'stars':visual}
 (p/'systems.json').write_text(json.dumps(result,indent=2)+'\n')
 print('Hosts:',sum(bool(v['planets']) for v in visual.values()),'Planets:',sum(len(v['planets']) for v in visual.values()),'Neutral:',sum(v['temperatureK'] is None for v in visual.values()),'Unmatched:',unmatched)
