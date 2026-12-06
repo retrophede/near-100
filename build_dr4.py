@@ -50,11 +50,17 @@ for s in base:
  comparison.append({'id':s['id'],'name':s['name'],'baselineEpoch':s['epoch'],'baselineDistanceLy':s['distanceLy'],'dr4DistanceLy':r['distance_pc']*LY,'dr4DistanceErrorLy':r['distance_pc_error']*LY,'distanceDifferenceLy':r['distance_pc']*LY-s['distanceLy'],'dr4SourceId':gid})
 meta={'release':'Gaia DR4','retrieved':'2026-12-06','defaultModel':'lin','epoch':2017.5,'matched':len(entries),'samplePolicy':'Fixed Sun + 99 stellar components selected from Reyle 2023. Ranks are baseline ranks, not a new DR4 nearest-star ranking. Exact DR3 identifier crossmatches only. Unmatched components retain their original epoch and measurements.','modelPolicy':'Linear is the comparison baseline chosen by this application, not an ESA preferred or validated-best solution. Acceleration and jerk alternatives are available for inspection. GOF and uncertainties are retained; poor fits and unresolved multiplicity require scientific interpretation.','motionPolicy':'Constant velocity extrapolation from DR4 Galactic velocities transformed into ICRS and J2000 ecliptic axes. No acceleration extrapolation, gravitational integration, binary motion or covariance propagation. Closest approaches are illustrative point estimates, not predictions with confidence intervals.','comparisonPolicy':'Distance differences are between the stated original epoch and J2017.5, not epoch-aligned residuals or significance estimates. Do not interpret as measurement improvement alone.','planetPolicy':'Gaia candidate signals are not additional confirmed planets. SPURIOUS signals are explicitly rejected. Existing NASA confirmed-planet snapshot remains the rendering source.','sources':[{'url':'https://cdn.gea.esac.esa.int/Gaia/gdr4/Performance_verification/'+n+'/data/'+n+'.parquet','jsonSha256':hashlib.sha256(gzip.decompress((p/'dr4-source'/f'{n}.json.gz').read_bytes())).hexdigest()} for n in names],'documentation':'https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_cu9pvp/sec_cu9pvp_dpacp226/'}
 out=json.dumps({'meta':meta,'stars':entries,'comparison':comparison},separators=(',',':'),allow_nan=False)+'\n'
-def equivalent(a,b):
- if isinstance(a,float) and isinstance(b,(float,int)):return math.isclose(a,b,rel_tol=1e-12,abs_tol=1e-12)
- if isinstance(a,dict):return isinstance(b,dict) and a.keys()==b.keys() and all(equivalent(a[k],b[k]) for k in a)
- if isinstance(a,list):return isinstance(b,list) and len(a)==len(b) and all(equivalent(x,y) for x,y in zip(a,b))
- return a==b
+def equivalent(a,b,path='root'):
+ if isinstance(a,float) and isinstance(b,(float,int)):
+  assert math.isclose(a,b,rel_tol=1e-12,abs_tol=1e-12), (path,a,b)
+ elif isinstance(a,dict):
+  assert isinstance(b,dict) and a.keys()==b.keys(), path
+  for k in a:equivalent(a[k],b[k],path+'/'+k)
+ elif isinstance(a,list):
+  assert isinstance(b,list) and len(a)==len(b), path
+  for i,(x,y) in enumerate(zip(a,b)):equivalent(x,y,path+'/'+str(i))
+ else:assert a==b,(path,a,b)
+ return True
 if '--check' in sys.argv:assert equivalent(json.loads((p/'dr4.json').read_text()),json.loads(out))
 else:(p/'dr4.json').write_text(out)
 assert len(entries)==88
