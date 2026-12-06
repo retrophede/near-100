@@ -7,10 +7,10 @@ export async function loadDR4(stars,visual){
  return catalogue;
 }
 export function createDR4Panel(scene,display=(p,t)=>p){
- const section=document.createElement('section');section.className='dr4-panel';document.getElementById('colour-note').before(section);
+ const section=document.createElement('section');section.className='dr4-panel';const disclosure=document.createElement('details');disclosure.className='dr4-disclosure';const summary=document.createElement('summary');summary.textContent='Gaia DR4 · motion & measurements';disclosure.append(summary,section);document.getElementById('colour-note').before(disclosure);
  let track=null,trackedStar=null;
  function clear(){trackedStar=null;if(track){scene.remove(track);track.traverse(o=>{o.geometry?.dispose();o.material?.dispose();});track=null;}}
- function show(s){clear();section.replaceChildren();if(s.id==='sun')return;
+ function show(s){disclosure.open=false;disclosure.hidden=s.id==='sun';clear();section.replaceChildren();if(s.id==='sun')return;
  const heading=document.createElement('p');heading.className='eyebrow';heading.textContent=s.dr4?'GAIA DR4 · J2017.5':'LEGACY CATALOGUE · NO EXACT DR4 MATCH';section.append(heading);if(!s.dr4)return;
  const select=document.createElement('select');select.setAttribute('aria-label','Inspect DR4 motion solution');for(const [v,t] of [['lin','Linear motion'],['acc','Constant acceleration'],['jrk','Variable acceleration']])select.add(new Option(t,v));section.append(select);
  const facts=document.createElement('dl'),note=document.createElement('p');note.className='data-note';section.append(facts,note);

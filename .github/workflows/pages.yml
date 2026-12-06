@@ -23,7 +23,7 @@ jobs:
       - name: Validate catalogue selection and coordinates
         run: python3 verify.py
       - name: Check JavaScript syntax
-        run: node --check app.js && node --check stellar-view.js && node --check dr4-view.js && node --check timeline.js && node --check galactic-view.js && node --test timeline.test.mjs galactic.test.mjs
+        run: node --check app.js && node --check stellar-view.js && node --check dr4-view.js && node --check timeline.js && node --check ui.js && node --check galactic-view.js && node --test timeline.test.mjs galactic.test.mjs
       - name: Verify Gaia DR4 overlay
         run: python3 build_dr4.py --check && python3 verify_dr4.py
       - name: Validate planetary crossmatches and visual metadata
@@ -33,7 +33,7 @@ jobs:
       - name: Package only public web assets
         run: |
           mkdir -p _site
-          cp index.html app.js style.css stars.json icon.svg _site/
+          cp index.html app.js style.css ui.css ui.js stars.json icon.svg _site/
           cp three.module.js three.core.js OrbitControls.js ibm-plex-mono.woff2 _site/
           cp THREE-LICENSE.txt FONT-LICENSE.txt DOTO-LICENSE.txt _site/
           cp near-logo.svg doto.ttf _site/

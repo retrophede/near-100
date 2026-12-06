@@ -3,7 +3,7 @@ export function positionAt(origin,velocity,years){return origin.map((x,i)=>x+(ve
 export function createTimeline(stars,onChange){
  const origins=stars.map(s=>[...s.position]);
  let years=0,playing=false;
- const panel=document.createElement('section');panel.className='timeline glass';panel.setAttribute('aria-label','Stellar motion timeline');
+ const panel=document.createElement('section');panel.className='timeline glass control-sheet';panel.setAttribute('aria-label','Stellar motion timeline');
  panel.innerHTML=`<div class="timeline-heading"><span>NEIGHBOURHOOD IN TIME</span><output id="time-offset" aria-live="off">J2017.5 · reference</output></div><div class="timeline-controls"><button id="time-play" aria-label="Play stellar motion" aria-pressed="false">▶</button><input id="time-range" type="range" min="-10000" max="10000" step="10" value="0" aria-label="Years relative to J2017.5"><button id="time-reset" aria-label="Reset to J2017.5">↺</button></div><div class="timeline-scale"><span>−10,000 yr</span><button id="time-reference">J2017.5</button><span>+10,000 yr</span></div><p id="time-note"></p><details><summary>Model & uncertainty</summary><p>Constant velocities; Galactic motion adds an adopted solar velocity. No gravity, binary orbits or propagated uncertainty. Colours and planet systems are held fixed. This is an illustrative projection, not a future nearest-star ranking.</p></details>`;
  document.getElementById('atlas').append(panel);
  const slider=panel.querySelector('#time-range'),output=panel.querySelector('output'),play=panel.querySelector('#time-play'),note=panel.querySelector('#time-note');
