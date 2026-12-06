@@ -23,7 +23,9 @@ jobs:
       - name: Validate catalogue selection and coordinates
         run: python3 verify.py
       - name: Check JavaScript syntax
-        run: node --check app.js
+        run: node --check app.js && node --check stellar-view.js
+      - name: Validate planetary crossmatches and visual metadata
+        run: python3 verify_systems.py
       - name: Confirm dataset reproducibility
         run: python3 build_catalog.py --check
       - name: Package only public web assets
@@ -33,6 +35,7 @@ jobs:
           cp three.module.js three.core.js OrbitControls.js ibm-plex-mono.woff2 _site/
           cp THREE-LICENSE.txt FONT-LICENSE.txt DOTO-LICENSE.txt _site/
           cp near-logo.svg doto.ttf _site/
+          cp stellar-view.js systems.json about.html sitemap.xml _site/
       - name: Upload website artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v4

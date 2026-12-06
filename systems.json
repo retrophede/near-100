@@ -1,0 +1,1874 @@
+{
+  "meta": {
+    "retrieved": "2026-12-06",
+    "planetSource": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cgaia_dr3_id%2Csy_dist%2Cra%2Cdec%2Cpl_orbper%2Cpl_orbsmax%2Cpl_orbeccen%2Cpl_rade%2Cpl_bmasse%2Cst_teff%2Cpl_controv_flag%2Ccb_flag%2Cpl_orbpererr1%2Cpl_orbpererr2%2Cpl_orbsmaxerr1%2Cpl_orbsmaxerr2%2Cpl_orbper_reflink%2Cpl_orbsmax_reflink%2Cst_teff_reflink+from+pscomppars+where+sy_dist+%3C+6.1&format=json",
+    "spectralSource": "https://www.pas.rochester.edu/~emamajek/EEM_dwarf_UBVIJHK_colors_Teff.txt",
+    "colourMethod": "Planck spectrum \u2192 approximate CIE XYZ \u2192 sRGB, normalised per star; temperature inferred from spectral type, not a measured spectrum. Unknowns neutral grey.",
+    "unmatchedOutsideCatalogue": [
+      "HD 20794 e",
+      "HD 20794 d",
+      "HD 20794 f",
+      "HD 20794 b"
+    ],
+    "policy": "Only archive confirmed, non-controversial planets are visualised. Disputed entries retained separately. Missing host data does not imply absence of planets. No DR4 astrometric update."
+  },
+  "stars": {
+    "sun": {
+      "temperatureK": 5772,
+      "temperatureMethod": "Solar effective temperature (IAU nominal)",
+      "colour": "#fff1ea",
+      "planets": [
+        {
+          "name": "Mercury",
+          "host": "Sun",
+          "match": "Solar System",
+          "periodDays": 88,
+          "semiMajorAU": 0.38703,
+          "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "name": "Venus",
+          "host": "Sun",
+          "match": "Solar System",
+          "periodDays": 224.7,
+          "semiMajorAU": 0.72326,
+          "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "name": "Earth",
+          "host": "Sun",
+          "match": "Solar System",
+          "periodDays": 365.2,
+          "semiMajorAU": 1.0,
+          "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "name": "Mars",
+          "host": "Sun",
+          "match": "Solar System",
+          "periodDays": 687,
+          "semiMajorAU": 1.52406,
+          "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "name": "Jupiter",
+          "host": "Sun",
+          "match": "Solar System",
+          "periodDays": 4331,
+          "semiMajorAU": 5.20388,
+          "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "name": "Saturn",
+          "host": "Sun",
+          "match": "Solar System",
+          "periodDays": 10747,
+          "semiMajorAU": 9.57219,
+          "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "name": "Uranus",
+          "host": "Sun",
+          "match": "Solar System",
+          "periodDays": 30589,
+          "semiMajorAU": 19.16444,
+          "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "name": "Neptune",
+          "host": "Sun",
+          "match": "Solar System",
+          "periodDays": 59800,
+          "semiMajorAU": 30.18048,
+          "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "1": {
+      "temperatureK": 2930,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb769",
+      "planets": [
+        {
+          "name": "Proxima Cen d",
+          "host": "Proxima Cen",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 5.12338,
+          "semiMajorAU": 0.02881,
+          "eccentricity": 0.0,
+          "periodErrorDays": [
+            -0.00035,
+            0.00035
+          ],
+          "semiMajorErrorAU": [
+            -0.00017,
+            0.00017
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2025A&A...700A..11M/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2025A&A...700A..11M/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Proxima%20Cen%20d"
+        },
+        {
+          "name": "Proxima Cen b",
+          "host": "Proxima Cen",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 11.18465,
+          "semiMajorAU": 0.04848,
+          "eccentricity": 0.0,
+          "periodErrorDays": [
+            -0.00053,
+            0.00053
+          ],
+          "semiMajorErrorAU": [
+            -0.00029,
+            0.00029
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2025A&A...700A..11M/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2025A&A...700A..11M/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Proxima%20Cen%20b"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "3": {
+      "temperatureK": 5770,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#fff1ea",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "4": {
+      "temperatureK": 5170,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffe9d6",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "5": {
+      "temperatureK": 3270,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc27e",
+      "planets": [
+        {
+          "name": "Barnard d",
+          "host": "Barnard's star",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 2.3402,
+          "semiMajorAU": 0.0188,
+          "eccentricity": 0.04,
+          "periodErrorDays": [
+            -0.0003,
+            0.0003
+          ],
+          "semiMajorErrorAU": [
+            -0.0003,
+            0.0003
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2025ApJ...982L...1B/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2025ApJ...982L...1B/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Barnard%20d"
+        },
+        {
+          "name": "Barnard b",
+          "host": "Barnard's star",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 3.1542,
+          "semiMajorAU": 0.0229,
+          "eccentricity": 0.03,
+          "periodErrorDays": [
+            -0.0004,
+            0.0004
+          ],
+          "semiMajorErrorAU": [
+            -0.0003,
+            0.0003
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2025ApJ...982L...1B/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2025ApJ...982L...1B/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Barnard%20b"
+        },
+        {
+          "name": "Barnard c",
+          "host": "Barnard's star",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 4.1244,
+          "semiMajorAU": 0.0274,
+          "eccentricity": 0.08,
+          "periodErrorDays": [
+            -0.0006,
+            0.0006
+          ],
+          "semiMajorErrorAU": [
+            -0.0004,
+            0.0004
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2025ApJ...982L...1B/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2025ApJ...982L...1B/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Barnard%20c"
+        },
+        {
+          "name": "Barnard e",
+          "host": "Barnard's star",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 6.7392,
+          "semiMajorAU": 0.0381,
+          "eccentricity": 0.04,
+          "periodErrorDays": [
+            -0.003,
+            0.003
+          ],
+          "semiMajorErrorAU": [
+            -0.0005,
+            0.0005
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2025ApJ...982L...1B/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2025ApJ...982L...1B/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Barnard%20e"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "9": {
+      "temperatureK": 2810,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb261",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "10": {
+      "temperatureK": 3620,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffcb92",
+      "planets": [
+        {
+          "name": "GJ 411 b",
+          "host": "GJ 411",
+          "match": "Reviewed catalogue alias",
+          "periodDays": 12.9394,
+          "semiMajorAU": 0.07879,
+          "eccentricity": 0.063,
+          "periodErrorDays": [
+            -0.0013,
+            0.0014
+          ],
+          "semiMajorErrorAU": [
+            -0.00055,
+            0.00056
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2022AJ....163..218H/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2022AJ....163..218H/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20411%20b"
+        },
+        {
+          "name": "HD 95735 c",
+          "host": "GJ 411",
+          "match": "Reviewed catalogue alias",
+          "periodDays": 2946.0,
+          "semiMajorAU": 2.94,
+          "eccentricity": 0.132,
+          "periodErrorDays": [
+            -180.0,
+            210.0
+          ],
+          "semiMajorErrorAU": [
+            -0.12,
+            0.14
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2022AJ....163..218H/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2022AJ....163..218H/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%2095735%20c"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "13": {
+      "temperatureK": 9300,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#d3ddff",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "14": {
+      "temperatureK": null,
+      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
+      "colour": "#b8b8b8",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "16": {
+      "temperatureK": 2810,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb261",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "15": {
+      "temperatureK": 3060,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffbb71",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "17": {
+      "temperatureK": 3270,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc27e",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "18": {
+      "temperatureK": 3060,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffbb71",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "19": {
+      "temperatureK": 5100,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffe8d4",
+      "planets": [
+        {
+          "name": "eps Eri b",
+          "host": "eps Eri",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 2680.0,
+          "semiMajorAU": 3.53,
+          "eccentricity": 0.06,
+          "periodErrorDays": [
+            -30.0,
+            30.0
+          ],
+          "semiMajorErrorAU": [
+            -0.04,
+            0.04
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2025AJ....170..301T/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2025AJ....170..301T/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/eps%20Eri%20b"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "21": {
+      "temperatureK": 3560,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffca8f",
+      "planets": [
+        {
+          "name": "GJ 887 e",
+          "host": "GJ 887",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 4.4249,
+          "semiMajorAU": 0.0417,
+          "eccentricity": null,
+          "periodErrorDays": [
+            -0.00013,
+            0.00014
+          ],
+          "semiMajorErrorAU": [
+            -0.0015,
+            0.0014
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2026A&A...707A..93H/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2026A&A...707A..93H/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20887%20e"
+        },
+        {
+          "name": "GJ 887 b",
+          "host": "GJ 887",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 9.2619,
+          "semiMajorAU": 0.0683,
+          "eccentricity": 0.14,
+          "periodErrorDays": [
+            -0.0005,
+            0.0005
+          ],
+          "semiMajorErrorAU": [
+            -0.0024,
+            0.0022
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2026A&A...707A..93H/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2026A&A...707A..93H/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20887%20b"
+        },
+        {
+          "name": "GJ 887 c",
+          "host": "GJ 887",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 21.784,
+          "semiMajorAU": 0.121,
+          "eccentricity": 0.17,
+          "periodErrorDays": [
+            -0.004,
+            0.004
+          ],
+          "semiMajorErrorAU": [
+            -0.005,
+            0.004
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2026A&A...707A..93H/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2026A&A...707A..93H/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20887%20c"
+        },
+        {
+          "name": "GJ 887 d",
+          "host": "GJ 887",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 50.77,
+          "semiMajorAU": 0.212,
+          "eccentricity": null,
+          "periodErrorDays": [
+            -0.05,
+            0.05
+          ],
+          "semiMajorErrorAU": [
+            -0.008,
+            0.007
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2026A&A...707A..93H/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2026A&A...707A..93H/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20887%20d"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "24": {
+      "temperatureK": 3210,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc07b",
+      "planets": [
+        {
+          "name": "Ross 128 b",
+          "host": "Ross 128",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 9.8658,
+          "semiMajorAU": 0.0496,
+          "eccentricity": 0.116,
+          "periodErrorDays": [
+            -0.007,
+            0.007
+          ],
+          "semiMajorErrorAU": [
+            -0.0017,
+            0.0017
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2018A&A...613A..25B/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2018A&A...613A..25B/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Ross%20128%20b"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "26": {
+      "temperatureK": 3060,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffbb71",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "27": {
+      "temperatureK": null,
+      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
+      "colour": "#b8b8b8",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "28": {
+      "temperatureK": null,
+      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
+      "colour": "#b8b8b8",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "30": {
+      "temperatureK": 4100,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffd6aa",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "29": {
+      "temperatureK": 4440,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffddba",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "31": {
+      "temperatureK": 6550,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#fef9ff",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "32": {
+      "temperatureK": null,
+      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
+      "colour": "#b8b8b8",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "33": {
+      "temperatureK": 3430,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc688",
+      "planets": [
+        {
+          "name": "Gl 725 A b",
+          "host": "Gl 725 A",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 11.2201,
+          "semiMajorAU": 0.068,
+          "eccentricity": 0.0,
+          "periodErrorDays": [
+            -0.0051,
+            0.0051
+          ],
+          "semiMajorErrorAU": [
+            -0.001,
+            0.001
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2025A&A...693A.164C/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2025A&A...693A.164C/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Gl%20725%20A%20b"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "34": {
+      "temperatureK": 3270,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc27e",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "35": {
+      "temperatureK": 3660,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffcc94",
+      "planets": [
+        {
+          "name": "GJ 15 A c",
+          "host": "GJ 15 A",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 7600.0,
+          "semiMajorAU": 5.4,
+          "eccentricity": 0.27,
+          "periodErrorDays": [
+            -1700.0,
+            2200.0
+          ],
+          "semiMajorErrorAU": [
+            -0.9,
+            1.0
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2018A&A...617A.104P/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2018A&A...617A.104P/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%2015%20A%20c"
+        }
+      ],
+      "disputedPlanets": [
+        {
+          "name": "GJ 15 A b",
+          "host": "GJ 15 A",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 11.4407,
+          "semiMajorAU": 0.072,
+          "eccentricity": 0.094,
+          "periodErrorDays": [
+            -0.0016,
+            0.0017
+          ],
+          "semiMajorErrorAU": [
+            -0.004,
+            0.003
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2018A&A...617A.104P/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2018A&A...617A.104P/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%2015%20A%20b"
+        }
+      ]
+    },
+    "38": {
+      "temperatureK": 3270,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc27e",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "39": {
+      "temperatureK": 2740,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb05c",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "40": {
+      "temperatureK": 4440,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffddba",
+      "planets": [
+        {
+          "name": "eps Ind A b",
+          "host": "eps Ind A",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 25450.0,
+          "semiMajorAU": 15.76,
+          "eccentricity": 0.25,
+          "periodErrorDays": [
+            -3302.0,
+            4387.0
+          ],
+          "semiMajorErrorAU": [
+            -1.39,
+            1.73
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2026AJ....172..115S/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2026AJ....172..115S/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/eps%20Ind%20A%20b"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "44": {
+      "temperatureK": 5430,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffeddf",
+      "planets": [],
+      "disputedPlanets": [
+        {
+          "name": "tau Cet g",
+          "host": "tau Cet",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 20.0,
+          "semiMajorAU": 0.133,
+          "eccentricity": 0.06,
+          "periodErrorDays": [
+            -0.01,
+            0.02
+          ],
+          "semiMajorErrorAU": [
+            -0.002,
+            0.001
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2017AJ....154..135F/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2017AJ....154..135F/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/tau%20Cet%20g"
+        },
+        {
+          "name": "tau Cet h",
+          "host": "tau Cet",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 49.41,
+          "semiMajorAU": 0.243,
+          "eccentricity": 0.23,
+          "periodErrorDays": [
+            -0.1,
+            0.08
+          ],
+          "semiMajorErrorAU": [
+            -0.003,
+            0.003
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2017AJ....154..135F/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2017AJ....154..135F/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/tau%20Cet%20h"
+        },
+        {
+          "name": "tau Cet f",
+          "host": "tau Cet",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 636.13,
+          "semiMajorAU": 1.334,
+          "eccentricity": 0.16,
+          "periodErrorDays": [
+            -47.69,
+            11.7
+          ],
+          "semiMajorErrorAU": [
+            -0.044,
+            0.017
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2017AJ....154..135F/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2017AJ....154..135F/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/tau%20Cet%20f"
+        }
+      ]
+    },
+    "45": {
+      "temperatureK": 2930,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb769",
+      "planets": [
+        {
+          "name": "GJ 1061 b",
+          "host": "GJ 1061",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 3.2073,
+          "semiMajorAU": 0.021,
+          "eccentricity": 0.05,
+          "periodErrorDays": [
+            -0.0003,
+            0.0002
+          ],
+          "semiMajorErrorAU": [
+            -0.0006,
+            0.0006
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2025A&A...698A.114D/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2025A&A...698A.114D/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%201061%20b"
+        },
+        {
+          "name": "GJ 1061 c",
+          "host": "GJ 1061",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 6.6821,
+          "semiMajorAU": 0.0342,
+          "eccentricity": 0.02,
+          "periodErrorDays": [
+            -0.0008,
+            0.0008
+          ],
+          "semiMajorErrorAU": [
+            -0.001,
+            0.0009
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2025A&A...698A.114D/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2025A&A...698A.114D/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%201061%20c"
+        },
+        {
+          "name": "GJ 1061 d",
+          "host": "GJ 1061",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 13.066,
+          "semiMajorAU": 0.054,
+          "eccentricity": 0.04,
+          "periodErrorDays": [
+            -0.002,
+            0.002
+          ],
+          "semiMajorErrorAU": [
+            -0.002,
+            0.002
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2025A&A...698A.114D/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2025A&A...698A.114D/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%201061%20d"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "49": {
+      "temperatureK": 3210,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc07b",
+      "planets": [
+        {
+          "name": "YZ Cet b",
+          "host": "YZ Cet",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 2.02087,
+          "semiMajorAU": 0.01634,
+          "eccentricity": 0.06,
+          "periodErrorDays": [
+            -9e-05,
+            7e-05
+          ],
+          "semiMajorErrorAU": [
+            -0.00041,
+            0.00035
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2020A&A...636A.119S/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2020A&A...636A.119S/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/YZ%20Cet%20b"
+        },
+        {
+          "name": "YZ Cet c",
+          "host": "YZ Cet",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 3.05989,
+          "semiMajorAU": 0.02156,
+          "eccentricity": 0.0,
+          "periodErrorDays": [
+            -0.0001,
+            0.0001
+          ],
+          "semiMajorErrorAU": [
+            -0.00054,
+            0.00046
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2020A&A...636A.119S/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2020A&A...636A.119S/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/YZ%20Cet%20c"
+        },
+        {
+          "name": "YZ Cet d",
+          "host": "YZ Cet",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 4.65626,
+          "semiMajorAU": 0.02851,
+          "eccentricity": 0.07,
+          "periodErrorDays": [
+            -0.00029,
+            0.00028
+          ],
+          "semiMajorErrorAU": [
+            -0.00071,
+            0.00061
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2020A&A...636A.119S/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2020A&A...636A.119S/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/YZ%20Cet%20d"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "53": {
+      "temperatureK": 3270,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc27e",
+      "planets": [
+        {
+          "name": "GJ 273 c",
+          "host": "GJ 273",
+          "match": "Reviewed catalogue alias",
+          "periodDays": 4.7234,
+          "semiMajorAU": 0.036467,
+          "eccentricity": 0.17,
+          "periodErrorDays": [
+            -0.0004,
+            0.0004
+          ],
+          "semiMajorErrorAU": [
+            -2e-06,
+            2e-06
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2017A&A...602A..88A/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2017A&A...602A..88A/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20273%20c"
+        },
+        {
+          "name": "GJ 273 b",
+          "host": "GJ 273",
+          "match": "Reviewed catalogue alias",
+          "periodDays": 18.6498,
+          "semiMajorAU": 0.091101,
+          "eccentricity": 0.1,
+          "periodErrorDays": [
+            -0.0052,
+            0.0059
+          ],
+          "semiMajorErrorAU": [
+            -1.7e-05,
+            1.9e-05
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2017A&A...602A..88A/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2017A&A...602A..88A/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20273%20b"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "56": {
+      "temperatureK": 2810,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb261",
+      "planets": [
+        {
+          "name": "Teegarden's Star b",
+          "host": "Teegarden's Star",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 4.90634,
+          "semiMajorAU": 0.0259,
+          "eccentricity": 0.03,
+          "periodErrorDays": [
+            -0.00041,
+            0.00041
+          ],
+          "semiMajorErrorAU": [
+            -0.0009,
+            0.0008
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2024A&A...684A.117D/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2024A&A...684A.117D/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Teegarden's%20Star%20b"
+        },
+        {
+          "name": "Teegarden's Star c",
+          "host": "Teegarden's Star",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 11.416,
+          "semiMajorAU": 0.0455,
+          "eccentricity": 0.04,
+          "periodErrorDays": [
+            -0.003,
+            0.003
+          ],
+          "semiMajorErrorAU": [
+            -0.0016,
+            0.0015
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2024A&A...684A.117D/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2024A&A...684A.117D/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Teegarden's%20Star%20c"
+        },
+        {
+          "name": "Teegarden's Star d",
+          "host": "Teegarden's Star",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 26.13,
+          "semiMajorAU": 0.0791,
+          "eccentricity": 0.07,
+          "periodErrorDays": [
+            -0.04,
+            0.03
+          ],
+          "semiMajorErrorAU": [
+            -0.0027,
+            0.0025
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2024A&A...684A.117D/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2024A&A...684A.117D/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Teegarden's%20Star%20d"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "59": {
+      "temperatureK": null,
+      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
+      "colour": "#b8b8b8",
+      "planets": [],
+      "disputedPlanets": [
+        {
+          "name": "Kapteyn c",
+          "host": "Kapteyn",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 121.54,
+          "semiMajorAU": 0.311,
+          "eccentricity": 0.23,
+          "periodErrorDays": [
+            -0.25,
+            0.25
+          ],
+          "semiMajorErrorAU": [
+            -0.014,
+            0.038
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2014MNRAS.443L..89A/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2014MNRAS.443L..89A/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Kapteyn%20c"
+        }
+      ]
+    },
+    "60": {
+      "temperatureK": 3660,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffcc94",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "62": {
+      "temperatureK": 3210,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc07b",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "63": {
+      "temperatureK": 2570,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffa94f",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "61": {
+      "temperatureK": 3430,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc688",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "65": {
+      "temperatureK": 2380,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffa140",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "66": {
+      "temperatureK": 3110,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffbd75",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "67": {
+      "temperatureK": 2930,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb769",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "69": {
+      "temperatureK": 3430,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc688",
+      "planets": [
+        {
+          "name": "Wolf 1061 b",
+          "host": "Wolf 1061",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 4.8869,
+          "semiMajorAU": 0.0375,
+          "eccentricity": 0.15,
+          "periodErrorDays": [
+            -0.0005,
+            0.0005
+          ],
+          "semiMajorErrorAU": [
+            -0.0013,
+            0.0012
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2017A&A...602A..88A/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2017A&A...602A..88A/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Wolf%201061%20b"
+        },
+        {
+          "name": "Wolf 1061 c",
+          "host": "Wolf 1061",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 17.8719,
+          "semiMajorAU": 0.089,
+          "eccentricity": 0.11,
+          "periodErrorDays": [
+            -0.0059,
+            0.0059
+          ],
+          "semiMajorErrorAU": [
+            -0.0031,
+            0.0029
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2017A&A...602A..88A/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2017A&A...602A..88A/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Wolf%201061%20c"
+        },
+        {
+          "name": "Wolf 1061 d",
+          "host": "Wolf 1061",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 217.21,
+          "semiMajorAU": 0.47,
+          "eccentricity": 0.55,
+          "periodErrorDays": [
+            -0.52,
+            0.55
+          ],
+          "semiMajorErrorAU": [
+            -0.017,
+            0.015
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2017A&A...602A..88A/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2017A&A...602A..88A/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/Wolf%201061%20d"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "73": {
+      "temperatureK": null,
+      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
+      "colour": "#b8b8b8",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "74": {
+      "temperatureK": 2930,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb769",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "76": {
+      "temperatureK": 3560,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffca8f",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "77": {
+      "temperatureK": 3110,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffbd75",
+      "planets": [
+        {
+          "name": "GJ 9066 c",
+          "host": "GJ 9066",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 771.36,
+          "semiMajorAU": 0.88,
+          "eccentricity": 0.46,
+          "periodErrorDays": [
+            -1.23,
+            1.34
+          ],
+          "semiMajorErrorAU": [
+            -0.02,
+            0.02
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2022A&A...663A..48Q/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2022A&A...663A..48Q/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%209066%20c"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "75": {
+      "temperatureK": 2680,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffad57",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "80": {
+      "temperatureK": 3430,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc688",
+      "planets": [
+        {
+          "name": "GJ 687 b",
+          "host": "GJ 687",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 38.142,
+          "semiMajorAU": 0.163,
+          "eccentricity": 0.17,
+          "periodErrorDays": [
+            -0.007,
+            0.007
+          ],
+          "semiMajorErrorAU": [
+            -0.003,
+            0.003
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2020ApJS..250...29F/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2020ApJS..250...29F/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20687%20b"
+        },
+        {
+          "name": "GJ 687 c",
+          "host": "GJ 687",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 727.562,
+          "semiMajorAU": 1.165,
+          "eccentricity": 0.4,
+          "periodErrorDays": [
+            -12.198,
+            12.198
+          ],
+          "semiMajorErrorAU": [
+            -0.023,
+            0.023
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2020ApJS..250...29F/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2020ApJS..250...29F/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20687%20c"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "82": {
+      "temperatureK": 3560,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffca8f",
+      "planets": [
+        {
+          "name": "GJ 674 b",
+          "host": "GJ 674",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 4.6938,
+          "semiMajorAU": 0.039,
+          "eccentricity": 0.2,
+          "periodErrorDays": [
+            -0.007,
+            0.007
+          ],
+          "semiMajorErrorAU": [
+            null,
+            null
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2007A&A...474..293B/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2007A&A...474..293B/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20674%20b"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "85": {
+      "temperatureK": 2740,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb05c",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "86": {
+      "temperatureK": null,
+      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
+      "colour": "#b8b8b8",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "89": {
+      "temperatureK": 2930,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb769",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "91": {
+      "temperatureK": 3210,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc07b",
+      "planets": [
+        {
+          "name": "GJ 876 d",
+          "host": "GJ 876",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 1.93778,
+          "semiMajorAU": 0.02080665,
+          "eccentricity": 0.207,
+          "periodErrorDays": [
+            -2e-05,
+            2e-05
+          ],
+          "semiMajorErrorAU": [
+            -1.5e-07,
+            1.5e-07
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2010ApJ...719..890R/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2010ApJ...719..890R/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20876%20d"
+        },
+        {
+          "name": "GJ 876 c",
+          "host": "GJ 876",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 30.0881,
+          "semiMajorAU": 0.12959,
+          "eccentricity": 0.25591,
+          "periodErrorDays": [
+            -0.0082,
+            0.0082
+          ],
+          "semiMajorErrorAU": [
+            -2.4e-05,
+            2.4e-05
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2010ApJ...719..890R/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2010ApJ...719..890R/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20876%20c"
+        },
+        {
+          "name": "GJ 876 b",
+          "host": "GJ 876",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 61.1166,
+          "semiMajorAU": 0.208317,
+          "eccentricity": 0.0324,
+          "periodErrorDays": [
+            -0.0086,
+            0.0086
+          ],
+          "semiMajorErrorAU": [
+            -2e-05,
+            2e-05
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2010ApJ...719..890R/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2010ApJ...719..890R/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20876%20b"
+        },
+        {
+          "name": "GJ 876 e",
+          "host": "GJ 876",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 124.26,
+          "semiMajorAU": 0.3343,
+          "eccentricity": 0.055,
+          "periodErrorDays": [
+            -0.7,
+            0.7
+          ],
+          "semiMajorErrorAU": [
+            -0.0013,
+            0.0013
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2010ApJ...719..890R/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2010ApJ...719..890R/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20876%20e"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "87": {
+      "temperatureK": 2930,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb769",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "88": {
+      "temperatureK": 2570,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffa94f",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "96": {
+      "temperatureK": 2930,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb769",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "97": {
+      "temperatureK": 2930,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb769",
+      "planets": [
+        {
+          "name": "GJ 1002 b",
+          "host": "GJ 1002",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 10.3465,
+          "semiMajorAU": 0.0457,
+          "eccentricity": null,
+          "periodErrorDays": [
+            -0.027,
+            0.027
+          ],
+          "semiMajorErrorAU": [
+            -0.0013,
+            0.0013
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2023A&A...670A...5S/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2023A&A...670A...5S/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%201002%20b"
+        },
+        {
+          "name": "GJ 1002 c",
+          "host": "GJ 1002",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 21.202,
+          "semiMajorAU": 0.0738,
+          "eccentricity": null,
+          "periodErrorDays": [
+            -0.013,
+            0.013
+          ],
+          "semiMajorErrorAU": [
+            -0.0021,
+            0.0021
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2023A&A...670A...5S/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2023A&A...670A...5S/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%201002%20c"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "99": {
+      "temperatureK": 4045,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffd5a8",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "100": {
+      "temperatureK": 3660,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffcc94",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "101": {
+      "temperatureK": 2930,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb769",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "102": {
+      "temperatureK": 3430,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc688",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "103": {
+      "temperatureK": 3620,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffcb92",
+      "planets": [
+        {
+          "name": "GJ 832 b",
+          "host": "GJ 832",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 3853.0,
+          "semiMajorAU": 3.7,
+          "eccentricity": 0.05,
+          "periodErrorDays": [
+            -47.0,
+            51.0
+          ],
+          "semiMajorErrorAU": [
+            -0.1,
+            0.1
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2023A&A...678A.107P/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2023A&A...678A.107P/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20832%20b"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "106": {
+      "temperatureK": 3060,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffbb71",
+      "planets": [
+        {
+          "name": "GJ 682 b",
+          "host": "GJ 682",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 17.478,
+          "semiMajorAU": 0.08,
+          "eccentricity": 0.08,
+          "periodErrorDays": [
+            -0.04,
+            0.062
+          ],
+          "semiMajorErrorAU": [
+            -0.004,
+            0.014
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2014MNRAS.441.1545T/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2014MNRAS.441.1545T/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20682%20b"
+        },
+        {
+          "name": "GJ 682 c",
+          "host": "GJ 682",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 57.32,
+          "semiMajorAU": 0.176,
+          "eccentricity": 0.1,
+          "periodErrorDays": [
+            -0.48,
+            0.45
+          ],
+          "semiMajorErrorAU": [
+            -0.009,
+            0.03
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2014MNRAS.441.1545T/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2014MNRAS.441.1545T/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20682%20c"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "110": {
+      "temperatureK": null,
+      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
+      "colour": "#b8b8b8",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "109": {
+      "temperatureK": 5220,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffead8",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "111": {
+      "temperatureK": 3110,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffbd75",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "112": {
+      "temperatureK": 3210,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc07b",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "114": {
+      "temperatureK": 2680,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffad57",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "116": {
+      "temperatureK": 4600,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffe0c0",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "115": {
+      "temperatureK": 5270,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffebda",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "117": {
+      "temperatureK": 7760,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#e6eaff",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "113": {
+      "temperatureK": 2680,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffad57",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "119": {
+      "temperatureK": 3270,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc27e",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "121": {
+      "temperatureK": 3210,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc07b",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "122": {
+      "temperatureK": 2740,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffb05c",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "124": {
+      "temperatureK": 3210,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc07b",
+      "planets": [
+        {
+          "name": "GJ 3323 b",
+          "host": "GJ 3323",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 5.3636,
+          "semiMajorAU": 0.03282,
+          "eccentricity": 0.23,
+          "periodErrorDays": [
+            -0.0007,
+            0.0007
+          ],
+          "semiMajorErrorAU": [
+            -0.00056,
+            0.00054
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2017A&A...602A..88A/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2017A&A...602A..88A/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%203323%20b"
+        },
+        {
+          "name": "GJ 3323 c",
+          "host": "GJ 3323",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 40.54,
+          "semiMajorAU": 0.1264,
+          "eccentricity": 0.17,
+          "periodErrorDays": [
+            -0.19,
+            0.21
+          ],
+          "semiMajorErrorAU": [
+            -0.0022,
+            0.0021
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2017A&A...602A..88A/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2017A&A...602A..88A/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%203323%20c"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "127": {
+      "temperatureK": 3620,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffcb92",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "129": {
+      "temperatureK": null,
+      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
+      "colour": "#b8b8b8",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "128": {
+      "temperatureK": 3210,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc07b",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "131": {
+      "temperatureK": 3430,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc688",
+      "planets": [
+        {
+          "name": "GJ 251 b",
+          "host": "GJ 251",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 14.237,
+          "semiMajorAU": 0.0808,
+          "eccentricity": 0.0,
+          "periodErrorDays": [
+            -0.0015,
+            0.0015
+          ],
+          "semiMajorErrorAU": [
+            -0.0042,
+            0.0042
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2025AJ....170..279B/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2025AJ....170..279B/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20251%20b"
+        },
+        {
+          "name": "GJ 251 c",
+          "host": "GJ 251",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 53.647,
+          "semiMajorAU": 0.196,
+          "eccentricity": 0.0,
+          "periodErrorDays": [
+            -0.044,
+            0.044
+          ],
+          "semiMajorErrorAU": [
+            -0.014,
+            0.014
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2025AJ....170..279B/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2025AJ....170..279B/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20251%20c"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "133": {
+      "temperatureK": 3210,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc07b",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "135": {
+      "temperatureK": 2420,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffa243",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "136": {
+      "temperatureK": 3620,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffcb92",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "138": {
+      "temperatureK": 3660,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffcc94",
+      "planets": [],
+      "disputedPlanets": [
+        {
+          "name": "GJ 229 b",
+          "host": "GJ 229",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 579.47495,
+          "semiMajorAU": 1.086,
+          "eccentricity": 0.404,
+          "periodErrorDays": [
+            -1.41414,
+            1.67942
+          ],
+          "semiMajorErrorAU": [
+            -0.015,
+            0.015
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2022ApJS..262...21F/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2022ApJS..262...21F/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20229%20b"
+        },
+        {
+          "name": "GJ 229 A c",
+          "host": "GJ 229",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 121.93268,
+          "semiMajorAU": 0.384,
+          "eccentricity": 0.366,
+          "periodErrorDays": [
+            -0.08158,
+            0.06708
+          ],
+          "semiMajorErrorAU": [
+            -0.005,
+            0.005
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2022ApJS..262...21F/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2022ApJS..262...21F/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20229%20A%20c"
+        }
+      ]
+    },
+    "142": {
+      "temperatureK": 5380,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffecdd",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "143": {
+      "temperatureK": 3210,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc07b",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "144": {
+      "temperatureK": 4600,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffe0c0",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "148": {
+      "temperatureK": 3210,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc07b",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "149": {
+      "temperatureK": 3110,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffbd75",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "150": {
+      "temperatureK": 3660,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffcc94",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "151": {
+      "temperatureK": 3430,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc688",
+      "planets": [
+        {
+          "name": "HD 180617 b",
+          "host": "HD 180617",
+          "match": "Gaia DR3 identifier",
+          "periodDays": 105.911,
+          "semiMajorAU": 0.343,
+          "eccentricity": 0.101,
+          "periodErrorDays": [
+            -0.109,
+            0.109
+          ],
+          "semiMajorErrorAU": [
+            -0.004,
+            0.004
+          ],
+          "periodSource": "https://ui.adsabs.harvard.edu/abs/2021AJ....161...10B/abstract",
+          "axisSource": "https://ui.adsabs.harvard.edu/abs/2021AJ....161...10B/abstract",
+          "source": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%20180617%20b"
+        }
+      ],
+      "disputedPlanets": []
+    },
+    "154": {
+      "temperatureK": 3470,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffc78a",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "153": {
+      "temperatureK": 2570,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffa94f",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "155": {
+      "temperatureK": 6050,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#fff4f2",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "145": {
+      "temperatureK": 3660,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffcc94",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "146": {
+      "temperatureK": null,
+      "temperatureMethod": "No applicable dwarf temperature calibration; neutral marker",
+      "colour": "#b8b8b8",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "156": {
+      "temperatureK": 4100,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffd6aa",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "157": {
+      "temperatureK": 5100,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffe8d4",
+      "planets": [],
+      "disputedPlanets": []
+    },
+    "158": {
+      "temperatureK": 5170,
+      "temperatureMethod": "Spectral-type estimate \u00b7 Pecaut & Mamajek",
+      "colour": "#ffe9d6",
+      "planets": [],
+      "disputedPlanets": []
+    }
+  }
+}
