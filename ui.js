@@ -3,19 +3,27 @@ export function createUI({timeline,closeCard}){
  const time=document.querySelector('.timeline');time.id='time-panel';$('open-solar').addEventListener('click',()=>closeCard());
  const views=document.createElement('section'),explore=document.createElement('section');
  views.id='views-panel';explore.id='explore-panel';views.className=explore.className='control-sheet glass';atlas.append(views,explore);
- function heading(panel,title){const row=document.createElement('div');row.className='sheet-heading';const h=document.createElement('h2');h.textContent=title;const b=document.createElement('button');b.textContent='×';b.setAttribute('aria-label','Close '+title.toLowerCase());b.onclick=()=>close(true);row.append(h,b);panel.prepend(row);}
  const viewSwitch=document.querySelector('.view-switch'),toggles=document.createElement('div');toggles.className='view-options';
  for(const id of ['plane','names','rotate'])toggles.append($(id));
  views.append(viewSwitch,toggles,document.querySelector('.zoom-controls'),document.querySelector('.colour-key'));
  explore.append(document.querySelector('.discovery-tools'),document.querySelector('.footer-meta'));
- heading(views,'View');heading(explore,'Explore');heading(time,'Time travel');
+ const info=document.createElement('section');info.className='map-guide';
+ const infoTitle=document.createElement('h3');infoTitle.textContent='Motion and map key';info.append(infoTitle);
+ const model=time.querySelector('details');model.open=true;
+ info.append(time.querySelector('#time-note'),model,time.querySelector('.frame-note'),document.querySelector('.colour-key'),document.querySelector('.discovery-tools p'),document.querySelector('.footer-meta'));
+ $('method').insertBefore(info,$('method').querySelector('.credits'));
+ $('orbit').textContent='Reset view';$('orbit').classList.remove('active');$('orbit').removeAttribute('aria-pressed');
+ $('open-solar').innerHTML='Solar System <span aria-hidden="true">↗</span>';
+ $('systems-toggle').textContent='Planet hosts';
+ for(const [id,icon,label] of [['plane','▱','Plane'],['names','Aa','Labels'],['rotate','↻','Auto orbit']])$(id).innerHTML=`<span class="control-icon" aria-hidden="true">${icon}</span><span>${label}</span>`;
+
  function wrap(parent,className,nodes){const box=document.createElement('div');box.className=className;nodes.forEach(n=>box.append(n));parent.append(box);return box;}
  const frameGroup=wrap(time,'time-frame',[time.querySelector('.timeline-heading'),time.querySelector('.frame-switch')]);
  const scrubGroup=wrap(time,'time-scrub',[time.querySelector('.timeline-controls'),time.querySelector('.timeline-scale')]);
- const infoGroup=wrap(time,'bar-info',[time.querySelector('#time-note'),time.querySelector('details'),time.querySelector('.frame-note')]);
- wrap(time,'bar-content time-content',[frameGroup,scrubGroup,infoGroup]);
- wrap(views,'bar-content view-content',[viewSwitch,toggles,views.querySelector('.zoom-controls'),views.querySelector('.colour-key')]);
- wrap(explore,'bar-content explore-content',[explore.querySelector('.discovery-tools'),explore.querySelector('.footer-meta')]);
+
+ wrap(time,'bar-content time-content',[frameGroup,scrubGroup]);
+ wrap(views,'bar-content view-content',[viewSwitch,toggles,views.querySelector('.zoom-controls')]);
+ wrap(explore,'bar-content explore-content',[explore.querySelector('.discovery-tools')]);
 
  const buttons={};for(const [key,text] of [['views','Views'],['time','Time'],['explore','Explore']]){const b=document.createElement('button');b.id='ui-'+key;b.className='dock-action';b.textContent=text;b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls',key+'-panel');buttons[key]=b;}
  const home=$('home');home.innerHTML='☉ <span>Sun</span>';dock.replaceChildren(home,buttons.views,buttons.time,buttons.explore);

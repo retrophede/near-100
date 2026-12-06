@@ -1,14 +1,14 @@
-import {createUI} from './ui.js?v=bar-2';
+import {createUI} from './ui.js?v=compact-3';
 let ui, mapOffset=0;
-import {createGalacticView} from './galactic-view.js?v=bar-2';
+import {createGalacticView} from './galactic-view.js?v=compact-3';
 let galacticView;
-import {createTimeline} from './timeline.js?v=bar-2';
+import {createTimeline} from './timeline.js?v=compact-3';
 let timeline, timelineUI=0, wasReference=true;
-import {loadDR4,createDR4Panel} from './dr4-view.js?v=bar-2';
+import {loadDR4,createDR4Panel} from './dr4-view.js?v=compact-3';
 let dr4Panel;
 import * as THREE from 'three';
 import {OrbitControls} from './OrbitControls.js';
-import {hostParticles,createSystemExplorer} from './stellar-view.js?v=bar-2';
+import {hostParticles,createSystemExplorer} from './stellar-view.js?v=compact-3';
 let visualData={},hostCloud,explorer,exploring=false,planetFilter=false,lastLabelTime=0;
 const $=id=>document.getElementById(id), fmt=(n,d=2)=>n==null?'—':n.toLocaleString('en-GB',{useGrouping:false,minimumFractionDigits:d,maximumFractionDigits:d});
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -19,7 +19,7 @@ const homePosition=new THREE.Vector3(33,28,42), origin=new THREE.Vector3(), proj
 const colour=s=>visualData[s.id]?.colour||'#b8b8b8';
 function line(a,b,color=0x454545,opacity=.4){return new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(...a),new THREE.Vector3(...b)]),new THREE.LineBasicMaterial({color,transparent:true,opacity,depthWrite:false}));}
 function createPlane(){const g=new THREE.Group();for(let i=-20;i<=20;i++){const end=Math.sqrt(400-i*i);if(!end)continue;const major=i%5===0;g.add(line([i,0,-end],[i,0,end],major?0x777568:0x3a3a38,major?.55:.32));g.add(line([-end,0,i],[end,0,i],major?0x777568:0x3a3a38,major?.55:.32));}for(let r=5;r<=20;r+=5){const pts=[];for(let i=0;i<=256;i++){const t=i/256*Math.PI*2;pts.push(new THREE.Vector3(Math.cos(t)*r,0,Math.sin(t)*r));}g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),new THREE.LineBasicMaterial({color:r===20?0x999682:0x777568,transparent:true,opacity:r===20?.8:.65})));}g.add(line([-21.8,0,0],[21.8,0,0],0x666457,.65));g.add(line([0,0,-21.8],[0,0,21.8],0x666457,.65));for(let i=0;i<120;i++){const t=i*Math.PI/60,r=20,rr=i%5?20.15:20.4;g.add(line([r*Math.cos(t),0,r*Math.sin(t)],[rr*Math.cos(t),0,rr*Math.sin(t)],0x777568,.6));}const desc=[];for(const r of [5,10,15,20])desc.push({text:r+' LY',p:new THREE.Vector3(r,0,.6)});desc.push({text:'λ 0°',p:new THREE.Vector3(22.2,0,0)},{text:'λ 90°',p:new THREE.Vector3(0,0,-22.2)});desc.forEach(({text,p})=>{const c=document.createElement('canvas');c.width=256;c.height=64;const ctx=c.getContext('2d');ctx.font='24px Plex, monospace';ctx.fillStyle='#8d8a79';ctx.textAlign='center';ctx.fillText(text,128,40);const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(c),transparent:true,opacity:.8,depthTest:false}));sp.position.copy(p);sp.scale.set(2.7,.675,1);g.add(sp);});return g;}
-function setMode(next){mode=next;['orbit'].forEach(id=>{$(id).classList.toggle('active',id===next);$(id).setAttribute('aria-pressed',id===next)});}
+function setMode(next){mode=next;}
 function moveCamera(pos,target=origin){
  if(reduced){camera.position.copy(pos);controls.target.copy(target);controls.update();return;}
  const from=camera.position.clone().sub(controls.target),to=pos.clone().sub(target);
