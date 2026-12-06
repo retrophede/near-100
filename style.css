@@ -29,3 +29,11 @@ header{top:32px;left:40px;display:grid;grid-template-columns:58px auto;column-ga
 .dr4-panel{border-top:1px solid #ffffff20;margin-top:16px;padding-top:16px}.dr4-panel select{width:100%;padding:10px 12px;border:1px solid #ffffff30;border-radius:12px;background:#1a1916;color:#e9cf87;font:inherit}.dr4-panel dl{font-size:11px;display:grid;grid-template-columns:1fr 1fr;gap:8px}.dr4-panel dd{text-align:right;margin:0}.dr4-panel a{font-size:10px;color:#e9cf87}.dr4-panel .data-note{line-height:1.55}.dr4-panel button[aria-pressed="true"]{border-color:#e9cf87;color:#e9cf87}
 
 .dr4-panel button[aria-pressed="true"]{background:#e9cf87;color:#17150e}.dr4-panel button:hover{color:#17150e}
+
+.timeline{position:absolute;z-index:8;bottom:132px;left:50%;transform:translateX(-50%);width:min(440px,calc(100vw - 32px));border-radius:23px;padding:15px 20px;color:#c7c5ba}.timeline-heading{display:flex;justify-content:space-between;gap:12px;font:8px var(--mono);letter-spacing:1px}.timeline output{color:var(--gold);letter-spacing:0;font-size:10px}.timeline-controls{display:flex;align-items:center;gap:12px;margin:9px 0 3px}.timeline-controls button{flex:none;width:34px;height:34px;color:var(--gold)}.timeline input{width:100%;min-width:0;accent-color:#e9cf87;cursor:pointer}.timeline-scale{display:flex;justify-content:space-between;align-items:center;font:8px var(--mono);color:#aaa}.timeline-scale button{font:8px var(--mono);border:0;background:none;color:var(--gold);padding:0}.timeline p{font:8px/1.5 var(--mono);margin:7px 0 0;color:#a8a69e}.timeline summary{font:8px var(--mono);color:#c6bb92;cursor:pointer;margin-top:7px}.timeline details[open] p{max-width:390px}.scene-caption{display:none}.star-row[hidden]{display:none}
+@media(min-width:1051px){.timeline{width:410px}}
+@media(max-width:1050px) and (min-width:651px){.timeline{left:25px;transform:none;width:300px}}
+@media(max-width:650px){.timeline{bottom:123px;padding:12px 16px}.timeline-heading{font-size:7px}.timeline output{font-size:9px}#star-card{bottom:295px;max-height:calc(100dvh - 400px)}.axis-note{display:none}.zoom-controls{bottom:295px}}
+@media(max-height:650px){.timeline{bottom:105px;padding:9px 14px}.timeline>p{display:none}.timeline details{display:none}}
+
+@media(max-width:650px){#star-card{max-height:min(32dvh,calc(100dvh - 400px))}}
