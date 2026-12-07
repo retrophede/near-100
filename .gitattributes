@@ -1,0 +1,9 @@
+* text=auto
+*.js text eol=lf
+*.mjs text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+three.core.js linguist-vendored
+three.module.js linguist-vendored
+OrbitControls.js linguist-vendored

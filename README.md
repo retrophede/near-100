@@ -1,13 +1,48 @@
 # NEAR/100
 
-An interactive atlas of the Sun and 99 nearby stars, with spectral colour estimates and a procedural planetary-system explorer.
+**An interactive 3D atlas of our stellar neighbourhood.** Explore the Sun and 99 nearby stars, inspect sourced measurements, follow their motion through time, and discover their planetary systems.
 
-[Explore the atlas](https://retrophede.github.io/near-100/) · [Data and method](https://retrophede.github.io/near-100/about.html)
+[Open the atlas](https://retrophede.github.io/near-100/) · [Data & methods](https://retrophede.github.io/near-100/about.html) · [Gaia overlay](https://retrophede.github.io/near-100/dr4.html)
 
-Drag to orbit, scroll to zoom, or select a star to inspect its data and explore its system.
+[![Verify and publish](https://github.com/retrophede/near-100/actions/workflows/pages.yml/badge.svg)](https://github.com/retrophede/near-100/actions/workflows/pages.yml)
 
-The star catalogue follows the 2023 Reylé census. Planet data comes from the NASA Exoplanet Archive; disputed entries are kept separate. Colours are estimates from spectral type. Planetary paths, surfaces and apparent sizes are illustrative.
+## Explore
 
-Three.js powers all geometry and shaders. No 3D models or surface textures are downloaded.
+- Navigate a real-distance star map with mouse, trackpad or touch.
+- Search individual stars and multiple-system components, with measurement cards and catalogue references.
+- Scrub a ±10,000-year timeline in a Sun-relative or Galactic motion frame, with smooth orientation changes.
+- Follow a fading direction guide toward the Galactic centre.
+- Explore the Solar System and documented exoplanets through procedural Three.js geometry.
+- Use compact, responsive controls with keyboard navigation and reduced-motion support.
 
-Gaia DR4 measurements are available for 88 exact crossmatches in the original sample. [Data and methods](https://retrophede.github.io/near-100/dr4.html) explain model choices, missing matches and candidate planets. The original 2023 sample and ranks remain reproducible.
+The app runs entirely in the browser. Three.js and fonts are served locally; no external 3D models, surface textures, account or backend are required.
+
+## Data and interpretation
+
+The selection is a fixed sample: the Sun plus 99 stellar components from the 2023 update of the Reylé nearby-star census. It is not a live nearest-star ranking. The current Gaia overlay contains 88 exact crossmatches; source records, identifiers and model notes remain separate from the baseline catalogue.
+
+Planet records come from a NASA Exoplanet Archive snapshot. Disputed entries are retained separately and are not rendered. Colours approximate temperature using available literature measurements or spectral-type estimates; they are not measured spectra. Missing calibrations use grey.
+
+Map distances are to scale. Marker sizes, planetary surfaces, orbital spacing and animation phases are illustrative. Timeline motion assumes constant velocities without gravity, binary orbits or propagated uncertainties. Components without usable velocity are hidden away from the reference time. Use the linked source catalogues for scientific analysis.
+
+See the [data documentation](https://retrophede.github.io/near-100/dr4.html) for provenance, epochs, crossmatches and limitations.
+
+## Run locally
+
+From the repository root, with Python 3 installed:
+
+```sh
+python3 -m http.server 4182 --bind 127.0.0.1
+```
+
+Open <http://127.0.0.1:4182/> in a browser with WebGL2 support. No package installation or application build is needed.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the code map, validation commands, data-update rules and release checks. GitHub Actions verifies changes before publishing the web assets to GitHub Pages.
+
+## Credits
+
+Created and directed by [retrophede](https://github.com/retrophede). Developed with coding assistance from OpenAI Codex.
+
+Three.js is distributed under the [MIT license](THREE-LICENSE.txt). Doto and IBM Plex Mono retain their respective [font](DOTO-LICENSE.txt) [licenses](FONT-LICENSE.txt). Astronomical data retains its source attribution and applicable terms. These third-party licenses do not grant a license to the original project code, branding or artwork.

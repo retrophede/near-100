@@ -20,16 +20,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - name: Validate catalogue selection and coordinates
-        run: python3 verify.py
-      - name: Check JavaScript syntax
-        run: node --check app.js && node --check stellar-view.js && node --check dr4-view.js && node --check timeline.js && node --check ui.js && node --check galactic-view.js && node --test timeline.test.mjs galactic.test.mjs
-      - name: Verify Gaia DR4 overlay
-        run: python3 build_dr4.py --check && python3 verify_dr4.py
-      - name: Validate planetary crossmatches and visual metadata
-        run: python3 verify_systems.py
-      - name: Confirm dataset reproducibility
-        run: python3 build_catalog.py --check
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify source, motion and reproducible datasets
+        run: python3 scripts/check.py
       - name: Package only public web assets
         run: |
           mkdir -p _site
