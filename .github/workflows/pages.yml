@@ -37,7 +37,7 @@ jobs:
           cp three.module.js three.core.js OrbitControls.js ibm-plex-mono.woff2 _site/
           cp THREE-LICENSE.txt FONT-LICENSE.txt DOTO-LICENSE.txt _site/
           cp LICENSE THIRD_PARTY_NOTICES.md licenses.html _site/
-          cp near-logo.svg doto.ttf _site/
+          cp near-logo.svg doto.ttf near-100-x.png near-100-og.png _site/
           cp stellar-view.js systems.json about.html sitemap.xml _site/
           cp dr4-view.js dr4.json dr4.html timeline.js galactic-view.js galactic-data.js _site/
       - name: Upload website artifact
