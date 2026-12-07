@@ -41,8 +41,12 @@ Open <http://127.0.0.1:4182/> in a browser with WebGL2 support. No package insta
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the code map, validation commands, data-update rules and release checks. GitHub Actions verifies changes before publishing the web assets to GitHub Pages.
 
+## License and data rights
+
+Original code, documentation and original artwork by retrophede are released under [MIT](LICENSE). Third-party components and astronomical data retain their own terms; **the bundled Gaia data is CC BY-NC 3.0 IGO, not MIT**. NASA, CDS and calibration-source rights are documented separately, including unresolved redistribution terms. See [Third-party notices](THIRD_PARTY_NOTICES.md) before redistributing data or using the bundled atlas commercially.
+
 ## Credits
 
 Created and directed by [retrophede](https://github.com/retrophede). Developed with coding assistance from OpenAI Codex.
 
-Three.js is distributed under the [MIT license](THREE-LICENSE.txt). Doto and IBM Plex Mono retain their respective [font](DOTO-LICENSE.txt) [licenses](FONT-LICENSE.txt). Astronomical data retains its source attribution and applicable terms. These third-party licenses do not grant a license to the original project code, branding or artwork.
+Three.js is distributed under the [MIT license](THREE-LICENSE.txt). Doto and IBM Plex Mono retain their respective [font](DOTO-LICENSE.txt) [licenses](FONT-LICENSE.txt). Astronomical data retains its source attribution and applicable terms. See [Third-party notices](THIRD_PARTY_NOTICES.md) for scope, source credits and data-use conditions.
