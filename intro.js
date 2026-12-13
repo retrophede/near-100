@@ -3,11 +3,12 @@ const atlas=document.getElementById('atlas');
 const enter=document.getElementById('intro-enter');
 const status=document.getElementById('intro-status');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const skip=document.getElementById('skip-intro');
 let leaving=false;
 function syncReady(){
  const error=document.getElementById('error');
- if(!error.hidden){status.textContent='The 3D map could not start. Enter to view details.';enter.disabled=false;}
- else if(document.getElementById('loading').hidden){status.textContent='100 stars. A different perspective.';enter.disabled=false;}
+ if(!error.hidden){status.textContent='The 3D map could not start. Enter to view details.';enter.disabled=skip.disabled=false;}
+ else if(document.getElementById('loading').hidden){status.textContent='A 3D atlas of the Sun and 99 nearby stars.';enter.disabled=skip.disabled=false;}
 }
 const observer=new MutationObserver(syncReady);
 observer.observe(atlas,{subtree:true,attributes:true,attributeFilter:['hidden']});
@@ -19,6 +20,8 @@ function finish(){
  atlas.inert=false;intro.remove();
  document.getElementById(document.getElementById('error').hidden?'space':'about').focus({preventScroll:true});
 }
+skip.onclick=()=>{if(!leaving)finish()};
+document.addEventListener('keydown',function escape(e){if(!intro.isConnected){document.removeEventListener('keydown',escape);return;}if(e.key==='Escape'&&!skip.disabled)skip.click();});
 enter.addEventListener('click',()=>{
  if(leaving)return;
  leaving=true;enter.disabled=true;document.body.classList.add('intro-leaving');
