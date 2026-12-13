@@ -57,5 +57,5 @@ export function createUI({timeline,closeCard}){
  // The slider owns horizontal drags; vertical gestures scroll the sheet normally.
  const range=$('time-range');range.addEventListener('pointerdown',e=>e.stopPropagation());
  function update(years,frame){buttons.time.classList.toggle('has-time',years!==0||frame==='galactic');buttons.time.title=`${frame==='galactic'?'Galactic':'Solar'} frame · ${Math.round(years)} years from J2017.5`;}
- return {get mapInset(){if(active)return Math.max(0,panels[active].offsetHeight+90-(innerWidth<=900?80:0));const card=$('star-card');return innerWidth<=650&&card.classList.contains('open')?Math.max(0,card.offsetHeight+10):0;},update,close,onStar(){close();}};
+ return {get mapInset(){if(active)return Math.max(0,panels[active].offsetHeight+90-(innerWidth<=900?80:0));const card=$('star-card');return innerWidth<=650&&card.classList.contains('open')?Math.max(0,card.offsetHeight+10):0;},update,close,showTime(){if(active!=="time")open("time");},onStar(){close();}};
 }
